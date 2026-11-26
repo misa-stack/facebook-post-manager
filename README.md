@@ -216,3 +216,12 @@ with your account.
 | [probe_cli.py](src/fbmanager/probe_cli.py) / [probe.py](src/fbmanager/probe.py) | Optional live two-Page integration probe. |
 
 The `probe` command makes live API calls and is not required for normal use.
+
+<!-- README mascot -->
+<p align="center">
+  <a href="https://commons.wikimedia.org/wiki/File:Cute-girl.svg">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Cute-girl.svg/500px-Cute-girl.svg.png" alt="Anime girl with a tablet" width="220">
+  </a>
+  <br>
+  <sub>Art by <a href="https://commons.wikimedia.org/wiki/File:Cute-girl.svg">bogdan</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></sub>
+</p>
